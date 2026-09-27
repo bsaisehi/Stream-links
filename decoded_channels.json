@@ -125,12 +125,6 @@
             "f3df7843080ae743bf865dc5fdf64c68": "567c863bc12eb74788ea74888c042e1b"
         }
     },
-    "Tnt3": {
-        "ManifestURI": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/2szrn2y3ep/out/v1/eacd8a4207dc4f0d9661a4b085b8fdd9/cenc.mpd",
-        "DRMKeys": {
-            "12413e2c2855cfc59ce0fe6b20cc71ca": "08d55a8f5fc93a9375f9b0cb2e1739ca"
-        }
-    },
     "Tnt4": {
         "ManifestURI": "https://a201aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/dash/enc/pnu10tp36z/out/v1/912e9db56d75403b8a9ac0a719110f36/cenc.mpd",
         "DRMKeys": {
