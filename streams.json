@@ -1,1 +1,214 @@
-{}
+{
+    "main": {
+        "ok": true,
+        "totalLiveEvents": 30,
+        "cricketMatches": 6,
+        "f1Sessions": 1,
+        "totalMpdStreams": 11,
+        "deadStreamsSkipped": 19,
+        "timestamp": "2026-11-19T15:23:02+00:00",
+        "items": [
+            {
+                "eid": "e1",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "Nepal Premier League T20",
+                "eventName": "NPL Nepal Premier League",
+                "match": "NPL vs NPL",
+                "teamA": "NPL",
+                "teamB": "NPL",
+                "startTime": "2026/11/17 06:45:36 +0000",
+                "streams": [
+                    {
+                        "sid": "e7s1",
+                        "title": "FANCODE - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+                        "drm": {
+                            "kid": "82dfca238e8c4b430a3269db71965db9",
+                            "key": "a00b28caf4ac628e77a553d440c0ddca"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e2",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "Abu Dhabi T10 League",
+                "eventName": "Abu Dhabi T10 League",
+                "match": "Abu Dhabi T10 vs Abu Dhabi T10",
+                "teamA": "Abu Dhabi T10",
+                "teamB": "Abu Dhabi T10",
+                "startTime": "2026/11/16 16:00:17 +0000",
+                "streams": [
+                    {
+                        "sid": "e9s2",
+                        "title": "PREMIER SPORTS - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+                        "drm": {
+                            "kid": "1a5df53609ebc9857898c490f4724918",
+                            "key": "77f62980d582ec541280796acf8b2d19"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e3",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "One Day International",
+                "eventName": "Australia vs England",
+                "match": "Australia vs England",
+                "teamA": "Australia",
+                "teamB": "England",
+                "startTime": "2026/11/18 03:30:10 +0000",
+                "streams": [
+                    {
+                        "sid": "e10s2",
+                        "title": "FANCODE - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+                        "drm": {
+                            "kid": "82dfca238e8c4b430a3269db71965db9",
+                            "key": "a00b28caf4ac628e77a553d440c0ddca"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e4",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "ICC World Test Championship",
+                "eventName": "South Africa vs Bangladesh",
+                "match": "South Africa vs Bangladesh",
+                "teamA": "South Africa",
+                "teamB": "Bangladesh",
+                "startTime": "2026/11/17 08:00:07 +0000",
+                "streams": [
+                    {
+                        "sid": "e11s2",
+                        "title": "FANCODE - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+                        "drm": {
+                            "kid": "1994b1df7dfd2e8a8d7b9bf3fb900285",
+                            "key": "22a1444b3da18e139191665b3d652835"
+                        },
+                        "statusCode": 200
+                    },
+                    {
+                        "sid": "e11s5",
+                        "title": "FANCODE - LQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
+                        "drm": {
+                            "kid": "5318e462b9e0677487cb87837f0bbdb1",
+                            "key": "4fa0fb973b95738306005f2e8591bf8e"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e5",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "Women's Big Bash League",
+                "eventName": "WBBL Women Big Bash League",
+                "match": "WBBL vs WBBL",
+                "teamA": "WBBL",
+                "teamB": "WBBL",
+                "startTime": "2026/11/17 08:10:39 +0000",
+                "streams": [
+                    {
+                        "sid": "e12s4",
+                        "title": "WILLOW HD",
+                        "stream": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd",
+                        "drm": {
+                            "kid": "290e09c837da78d5cd961978d390515c",
+                            "key": "b748836c71e6a4ca68ef5b5652db6247"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e6",
+                "sport": "cricket",
+                "eventCat": "Cricket",
+                "eventType": "ICC World Test Championship",
+                "eventName": "New Zealand vs India",
+                "match": "New Zealand vs India",
+                "teamA": "New Zealand",
+                "teamB": "India",
+                "startTime": "2026/11/18 22:00:35 +0000",
+                "streams": [
+                    {
+                        "sid": "e13s4",
+                        "title": "TNT SPORTS - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+                        "drm": {
+                            "kid": "cc91508324ce9dcaf425a43d58f1d9d4",
+                            "key": "643e5474d9edd87c7d9091c8c97994ca"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            },
+            {
+                "eid": "e7",
+                "sport": "f1",
+                "eventCat": "Motorsport",
+                "eventType": "Formula 1",
+                "eventName": "Formula 1",
+                "match": "Formula 1",
+                "teamA": "Formula 1",
+                "teamB": "Formula 1",
+                "startTime": "2026/11/20 00:30:55 +0000",
+                "streams": [
+                    {
+                        "sid": "e7s3",
+                        "title": "FANCODE - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+                        "drm": {
+                            "kid": "1994b1df7dfd2e8a8d7b9bf3fb900285",
+                            "key": "22a1444b3da18e139191665b3d652835"
+                        },
+                        "statusCode": 200
+                    },
+                    {
+                        "sid": "e7s4",
+                        "title": "SKY SPORT F1 - AQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9fm80mkzat/out/v1/c46b85c35e7b4a0086723fe79de09b6b/cenc.mpd",
+                        "drm": {
+                            "kid": "0d7d09d646a2a4edd51b87563abe77a3",
+                            "key": "a1e63461298a129daa947f42cbad4aa2"
+                        },
+                        "statusCode": 200
+                    },
+                    {
+                        "sid": "e7s5",
+                        "title": "SporTV BR - AQ",
+                        "stream": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd",
+                        "drm": {
+                            "kid": "902e5ec0e3d05e665daa32fc23f4f59e",
+                            "key": "7b2322a273843921a43e2c61dac7cae3"
+                        },
+                        "statusCode": 200
+                    },
+                    {
+                        "sid": "e7s9",
+                        "title": "FANCODE - LQ",
+                        "stream": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/eayjamsonn/out/v1/6c25cddab58043a6ace0ac64d97983f0/cenc-sd.mpd",
+                        "drm": {
+                            "kid": "5318e462b9e0677487cb87837f0bbdb1",
+                            "key": "4fa0fb973b95738306005f2e8591bf8e"
+                        },
+                        "statusCode": 200
+                    }
+                ]
+            }
+        ]
+    }
+}
